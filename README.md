@@ -7,6 +7,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Global-HR-Payroll-Cloud/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-HR-Payroll-Cloud?style=flat-square&color=blue" alt="GitHub Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Global-HR-Payroll-Cloud/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Global-HR-Payroll-Cloud"><img src="https://img.shields.io/badge/Global%20Payroll-HRIS%20%26%20EOR-0ea5e9?style=flat-square" alt="Global Payroll HRIS & EOR" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 # 🌍 Awesome Global HR & Payroll Cloud
@@ -131,6 +132,22 @@ The **global payroll software and HR cloud market** is valued at **$10B–$14B (
 2. Add or update a SaaS platform (with verified pricing, free tier/trial limits, and valuation/revenue) or an open-source GitHub project (with `style=social&color=white` star badge).
 3. Keep descriptions factual, concise, and properly sorted.
 4. Open a Pull Request!
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Global HR & Payroll Cloud**! If you find this directory helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing updates
+- 📣 **Sharing** it with People Ops, finance, and engineering teams
+- ☕ **[Buying a coffee / Sponsoring on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-HR-Payroll-Cloud&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-HR-Payroll-Cloud&type=date&legend=top-left)
 
 ---
 
