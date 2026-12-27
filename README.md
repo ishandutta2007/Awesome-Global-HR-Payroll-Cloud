@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=whtte" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Global-HR-Payroll-Cloud/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-HR-Payroll-Cloud?style=flat-square&color=blue" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Global-HR-Payroll-Cloud/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-HR-Payroll-Cloud?style=flat-square&color=blue" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Global-HR-Payroll-Cloud/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Global-HR-Payroll-Cloud"><img src="https://img.shields.io/badge/Global%20Payroll-HRIS%20%26%20EOR-0ea5e9?style=flat-square" alt="Global Payroll HRIS & EOR" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
@@ -62,66 +62,66 @@ The **global payroll software and HR cloud market** is valued at **$10B–$14B (
 
 ## 🛠️ Open-Source GitHub Projects
 
-*(Sorted by GitHub Stars, descending)*
+*(Sorted by GitHub_Stars, descending)*
 
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source enterprise suite offering employee records, contract management, configurable Python-based salary rules, batch payslip runs, and accounting integration.
 
-- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
   Open-source Rust payment switch and orchestration engine used by global payroll builders to route cross-border salary and contractor payouts across local payment rails.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Enterprise open-source ERP integrating multi-entity HR operations, multi-currency payroll accounting, bank payment entry generation, and cost-center general ledger postings.
 
-- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Open-source identity provider automating SCIM/SSO provisioning and offboarding workflows tied to HRIS employee lifecycle events.
 
-- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub_Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
   Open-source document signing platform for localized employment contracts, tax declarations, NDAs, and global offer letters.
 
-- **[Snipe-IT (`grokability/snipe-it`)](https://github.com/grokability/snipe-it)** [![GitHub stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
+- **[Snipe-IT (`grokability/snipe-it`)](https://github.com/grokability/snipe-it)** [![GitHub_Stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
   Open-source IT asset management system for tracking global employee hardware, software licenses, and onboarding/offboarding equipment lifecycles.
 
-- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
+- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub_Stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
   Open-source DocuSign alternative for self-hosted e-signatures on international employment agreements and compliance forms.
 
-- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Full-featured, 100% open-source HR and payroll suite built on Frappe/ERPNext supporting multi-company salary structures, income tax slabs, flexible benefits, payroll entries, and self-service payslips.
 
-- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   Open-source multi-timezone time-tracking and attendance platform tracking hourly/overtime work hours for accurate export into payroll processing engines.
 
-- **[Frankfurter (`hakanensari/frankfurter`)](https://github.com/hakanensari/frankfurter)** [![GitHub stars](https://img.shields.io/github/stars/hakanensari/frankfurter?style=social&color=white)](https://github.com/hakanensari/frankfurter/stargazers)  
+- **[Frankfurter (`hakanensari/frankfurter`)](https://github.com/hakanensari/frankfurter)** [![GitHub_Stars](https://img.shields.io/github/stars/hakanensari/frankfurter?style=social&color=white)](https://github.com/hakanensari/frankfurter/stargazers)  
   Free, self-hostable open-source currency exchange rate API powered by European Central Bank reference rates for multi-currency payroll conversions.
 
-- **[Horilla HR (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HR (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   Free, open-source Python/Django HR and payroll platform covering employee onboarding, biometric/web attendance, leave accruals, allowance/deduction rules, and automated payslip generation.
 
-- **[OrangeHRM (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Established open-source HRIS featuring Personnel Information Management (PIM), multi-location leave/attendance tracking, shift scheduling, and payroll data export workflows.
 
-- **[TimeOff.Management (`timeoff-management/timeoff-management-application`)](https://github.com/timeoff-management/timeoff-management-application)** [![GitHub stars](https://img.shields.io/github/stars/timeoff-management/timeoff-management-application?style=social&color=white)](https://github.com/timeoff-management/timeoff-management-application/stargazers)  
+- **[TimeOff.Management (`timeoff-management/timeoff-management-application`)](https://github.com/timeoff-management/timeoff-management-application)** [![GitHub_Stars](https://img.shields.io/github/stars/timeoff-management/timeoff-management-application?style=social&color=white)](https://github.com/timeoff-management/timeoff-management-application/stargazers)  
   Lightweight open-source absence and PTO management web application supporting country-specific public holidays, leave accruals, and payroll absence reporting.
 
-- **[Axelor Open Suite (`axelor/axelor-open-suite`)](https://github.com/axelor/axelor-open-suite)** [![GitHub stars](https://img.shields.io/github/stars/axelor/axelor-open-suite?style=social&color=white)](https://github.com/axelor/axelor-open-suite/stargazers)  
+- **[Axelor Open Suite (`axelor/axelor-open-suite`)](https://github.com/axelor/axelor-open-suite)** [![GitHub_Stars](https://img.shields.io/github/stars/axelor/axelor-open-suite?style=social&color=white)](https://github.com/axelor/axelor-open-suite/stargazers)  
   Open-source low-code/BPM ERP platform featuring full HR and payroll preparation modules for contracts, timesheets, leave workflows, and variable pay components.
 
-- **[IceHrm (`gamonoid/icehrm`)](https://github.com/gamonoid/icehrm)** [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
+- **[IceHrm (`gamonoid/icehrm`)](https://github.com/gamonoid/icehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
   Open-source human resource management system engineered for distributed organizations with multi-country holiday calendars, time logs, expense claims, and payroll reports.
 
-- **[iDempiere (`idempiere/idempiere`)](https://github.com/idempiere/idempiere)** [![GitHub stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
+- **[iDempiere (`idempiere/idempiere`)](https://github.com/idempiere/idempiere)** [![GitHub_Stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
   Enterprise-grade open-source ERP/CRM with community HR and payroll plugins supporting multi-organization hierarchies, localized tax rules, and general ledger integration.
 
-- **[MintHCM (`minthcm/minthcm`)](https://github.com/minthcm/minthcm)** [![GitHub stars](https://img.shields.io/github/stars/minthcm/minthcm?style=social&color=white)](https://github.com/minthcm/minthcm/stargazers)  
+- **[MintHCM (`minthcm/minthcm`)](https://github.com/minthcm/minthcm)** [![GitHub_Stars](https://img.shields.io/github/stars/minthcm/minthcm?style=social&color=white)](https://github.com/minthcm/minthcm/stargazers)  
   Open-source Human Capital Management suite built on Symfony/Angular focusing on recruitment, onboarding, competency tracking, and core employee records.
 
-- **[OpenFisca (`openfisca/openfisca-core`)](https://github.com/openfisca/openfisca-core)** [![GitHub stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
+- **[OpenFisca (`openfisca/openfisca-core`)](https://github.com/openfisca/openfisca-core)** [![GitHub_Stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
   Open-source statutory tax and benefit microsimulation engine powering country-specific packages (`openfisca-france`, `openfisca-uk`, etc.) for localized payroll tax and social security calculations.
 
-- **[Payroll Engine (`Payroll-Engine/PayrollEngine`)](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
+- **[Payroll Engine (`Payroll-Engine/PayrollEngine`)](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub_Stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
   Open-source, regulation-driven multi-country and multi-tenant payroll calculation framework separating configurable statutory tax/social rules from core engine code.
 
-- **[Sentrifugo (`sapplica/sentrifugo`)](https://github.com/sapplica/sentrifugo)** [![GitHub stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers)  
+- **[Sentrifugo (`sapplica/sentrifugo`)](https://github.com/sapplica/sentrifugo)** [![GitHub_Stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers)  
   Configurable open-source HRMS providing employee self-service, leave management, attendance tracking, appraisals, and workforce reporting for mid-sized teams.
 
 ---
@@ -129,7 +129,7 @@ The **global payroll software and HR cloud market** is valued at **$10B–$14B (
 ## 🤝 How to Contribute
 
 1. Fork this repository.
-2. Add or update a SaaS platform (with verified pricing, free tier/trial limits, and valuation/revenue) or an open-source GitHub project (with `style=social&color=white` star badge).
+2. Add or update a SaaS platform (with verified pricing, free tier/trial limits, and valuation/revenue) or an open-source GitHub project (with `style=social&color=white` Stars_Badge).
 3. Keep descriptions factual, concise, and properly sorted.
 4. Open a Pull Request!
 
