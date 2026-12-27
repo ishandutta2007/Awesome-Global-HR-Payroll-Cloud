@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Deel Cloud Platform](https://deel.com)**  
-
-  All-in-one global HR, payroll, and Employer of Record (EOR) cloud unifying multi-country payroll engines, contractor payouts, immigration, and compliance across 150+ countries.
-
-
-
-- **[Rippling](https://rippling.com)**  
-
-  Unified workforce platform combining global HRIS, native multi-country payroll runs, automated tax filings, IT device/app management, and spend controls from one employee graph.
-
-
-
-- **[Remote](https://remote.com)**  
-
-  Global HR and payroll platform enabling distributed companies to run multi-country payroll, hire via owned entities or EOR, and manage localized benefits and IP protection.
-
-
-
-- **[Oyster](https://oysterhr.com)**  
-
-  Global employment and payroll cloud simplifying cross-border hiring, automated local-currency salary disbursements, statutory benefits, and compliance across 180+ countries.
-
-
-
-- **[Papaya Global](https://papayaglobal.com)**  
-
-  Enterprise global payroll and workforce payments platform consolidating multi-country payroll cycles, automated data validation, BI reporting, and regulated cross-border payment rails.
-
-
-
-- **[Velocity Global (Pebl)](https://velocityglobal.com)**  
-
-  Global workforce management and EOR platform delivering compliant multi-country payroll, statutory benefits administration, and international expansion support across 185+ countries.
-
-
-
-- **[Workday HCM & Global Payroll](https://workday.com)**  
-
-  Enterprise cloud human capital management and payroll suite offering unified core HR, native payroll engines, time tracking, and global payroll partner integrations.
-
-
-
-- **[HiBob (Bob)](https://hibob.com)**  
-
-  Modern cloud HRIS built for multinational and hybrid organizations with centralized employee records, global payroll hub integrations, compensation cycles, and people analytics.
-
-
-
-- **[BambooHR](https://bamboohr.com)**  
-
-  Cloud HR and payroll platform designed for growing teams with integrated employee data, time tracking, performance management, and streamlined payroll workflows.
-
-
-
-- **[Globalization Partners (G-P)](https://globalization-partners.com)**  
-
-  Global employment and EOR platform providing localized payroll execution, statutory tax compliance, and AI-powered international HR guidance across 180+ countries.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Deel Cloud Platform](https://deel.com)** | All-in-one global HR, payroll, and Employer of Record (EOR) cloud unifying multi-country payroll engines, contractor payouts, immigration, and compliance across 150+ countries. | **$29/employee/mo** (Global Payroll); **$49/contractor/mo** (Contractor Management); **$599/employee/mo** (EOR) | **Deel HR:** Free forever for up to **200 employees** (core HRIS, time-off, org charts); no free trial for paid EOR/payroll tiers (demo only). |
+| **[Rippling](https://rippling.com)** | Unified workforce platform combining global HRIS, native multi-country payroll runs, automated tax filings, IT device/app management, and spend controls from one employee graph. | **$8/employee/mo** base (plus ~$40/mo platform fee; modular add-ons extra) | No permanently free tier or self-serve free trial (demo only); **Startup Program** offers eligible VC-backed startups up to **6 months** free. |
+| **[Remote](https://remote.com)** | Global HR and payroll platform enabling distributed companies to run multi-country payroll, hire via owned entities or EOR, and manage localized benefits and IP protection. | **$29/contractor/mo** (Contractor Management); **$599/employee/mo** (EOR annual) | **30-day free trial** for Contractor Management (activates on first contractor invite); no free trial or free tier for EOR. |
+| **[Oyster](https://oysterhr.com)** | Global employment and payroll cloud simplifying cross-border hiring, automated local-currency salary disbursements, statutory benefits, and compliance across 180+ countries. | **$29/contractor/mo** (Global Contractors); **$599/employee/mo** (EOR) | **Free account** to explore dashboard & compliance tools; **30-day free trial** for Global Contractors (first monthly fee waived); no free trial for EOR. |
+| **[Papaya Global](https://papayaglobal.com)** | Enterprise global payroll and workforce payments platform consolidating multi-country payroll cycles, automated data validation, BI reporting, and regulated cross-border payment rails. | **$3.50–$5/user/mo** (Payments OS); **$20–$29/employee/mo** (Payroll); **$499+/employee/mo** (EOR) | No permanently free tier or self-serve free trial (custom demo and quote required). |
+| **[Velocity Global (Pebl)](https://velocityglobal.com)** | Global workforce management and EOR platform delivering compliant multi-country payroll, statutory benefits administration, and international expansion support across 185+ countries. | **$399/employee/mo** (EOR base tier) | No permanently free tier or self-serve free trial (guided demo and custom country quote only). |
+| **[Workday HCM & Global Payroll](https://workday.com)** | Enterprise cloud human capital management and payroll suite offering unified core HR, native payroll engines, time tracking, and global payroll partner integrations. | **~$14–$45/employee/mo** (Core HCM estimate; enterprise quote-based) | No free tier or free trial for Core HCM (custom demo only); **30-day free trial** occasionally offered for Workday Adaptive Planning. |
+| **[HiBob (Bob)](https://hibob.com)** | Modern cloud HRIS built for multinational and hybrid organizations with centralized employee records, global payroll hub integrations, compensation cycles, and people analytics. | **~$8–$14/employee/mo** (Core HRIS estimate; $16–$25+/mo with add-ons) | No permanently free tier or self-serve free trial (personalized live demo and custom quote only). |
+| **[BambooHR](https://bamboohr.com)** | Cloud HR and payroll platform designed for growing teams with integrated employee data, time tracking, performance management, and streamlined payroll workflows. | **$10/employee/mo** (Core, >25 employees) or **$250/mo** flat (≤25 employees) | No permanently free tier or self-serve free trial (0 days; personalized free live demo only). |
+| **[Globalization Partners (G-P)](https://globalization-partners.com)** | Global employment and EOR platform providing localized payroll execution, statutory tax compliance, and AI-powered international HR guidance across 180+ countries. | **$39/contractor/mo** (G-P Contractor); **$599/employee/mo** (EOR) | No free trial for EOR (demo only); **14-day free trial** available for **G-P Gia** (AI HR compliance assistant). |
 
 
 
